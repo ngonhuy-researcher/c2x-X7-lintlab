@@ -1,0 +1,14 @@
+[project]
+name = "c2x-x7-py"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "B"]
+
+[tool.pylint.main]
+load-plugins = ["c2x_x7_plugin"]
