@@ -1,0 +1,4 @@
+name: c2x-x7/marker-pack
+version: 0.0.1
+dependencies:
+  codeql/javascript-all: "*"

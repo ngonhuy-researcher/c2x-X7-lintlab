@@ -1,0 +1,10 @@
+name: "c2x-X7 h7 probe configuration"
+paths:
+  - src
+paths-ignore:
+  - node_modules
+queries:
+  - uses: security-extended
+packs:
+  javascript:
+    - c2x-x7/marker-pack
